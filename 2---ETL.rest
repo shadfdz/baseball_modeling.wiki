@@ -1,4 +1,4 @@
-### ETL Process
+ETL Process
 
 The majority of the ETL process was performed in MySQL. Since the dataset was time series, the data had to be initially organized in an ascending order. The goal of the ETL process was to create a table of every game with features that contained a difference in historical statistics between the two opposing teams. The table would include columns containing a difference in stats between the opposing starting pitchers, team pitching, and team batting with win or lose as the response column. Since the data was time series, every statistic had to be transformed as a rolling sum or average. For this project, the pitcher counts, team batting, and team pitching were individually joined with the game data. A temporary lookup table was created for each containing rolling average or sums that will be used for calculations in another table. The following is an example for a lookup table of the starting pitcher stats. The rolling averages or sums were performed of each column by partitioning by pitcher over 25 days using a window function.
 
