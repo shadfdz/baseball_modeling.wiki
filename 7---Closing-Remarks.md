@@ -1,1 +1,2 @@
-asdfdfd
+### Closing Remarks
+Much could have been done to tweak the modeling aspect of this study. Hyper parameter tuning and cross validation was not performed although I  believe the power of better features will be more impactful. Adding a ranking system for each could also be a better metric. Furthermore, a more in depth analysis of play by play metrics could be performed although the big challenge would be the ETL aspect of the study. 
