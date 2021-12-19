@@ -9,3 +9,8 @@ Results indicate that the starting pitcher's average strikeout over 50 games was
 
 
 ### Correlation Matrix
+The pearson correlation was calculated between all the predictors since all were continuous variables. Initial glance of the matrix plot showed correlation between multiple features. For starting pitch, SP_whip was dropped since it was correlated to 3 other features and it was much lower in rank and had a higher p value. The starting FIP was also dropped since it was slightly correlated to the KBB. Although the two features were almost ranked the same including the same p and t values, the difference of response bin mean of KBB was better. The feature to base over pitches thrown was also dropped since it had a lower rank and lower t value compared to its correlate. For team pitching, homerun over strikeout, single + double + triple, and average strikeout were also dropped using the same process that was used for the starting pitcher. For Team batting, average homerun and batting average were dropped. 
+
+
+### Brute Force Tables
+The brute force tables showed the highly correlated predictors as well as their combined response plot. As expected, some features that were not excellent predictors showed combined response plots that were not promising. Home run hits and average home runs combined response plot showed a poor correlation to the response.  
