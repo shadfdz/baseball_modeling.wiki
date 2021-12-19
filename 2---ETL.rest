@@ -1,0 +1,28 @@
+### ETL Process
+
+> The majority of the ETL process was performed in MySQL. Since the dataset was time series, the data had to be initially organized in an ascending order. The goal of the ETL process was to create a table of every game with features that contained a difference in historical statistics between the two opposing teams. The table would include columns containing a difference in stats between the opposing starting pitchers, team pitching, and team batting with win or lose as the response column. Since the data was time series, every statistic had to be transformed as a rolling sum or average. For this project, the pitcher counts, team batting, and team pitching were individually joined with the game data. A temporary lookup table was created for each containing rolling average or sums that will be used for calculations in another table. The following is an example for a lookup table of the starting pitcher stats. The rolling averages or sums were performed of each column by partitioning by pitcher over 25 days using a window function
+
+```sql
+CREATE TEMPORARY TABLE t_rolling_lookup_starting_pitch ENGINE=MEMORY AS
+Select
+       local_date,
+       g.game_id,
+       pitcher,
+       SUM(Walk) OVER (PARTITION BY pitcher ORDER BY local_date asc ROWS BETWEEN 25 PRECEDING AND 1 PRECEDING) as r_walk,      
+}
+```
+
+The values in this tables were further transformed by creating combinations of the rolling sums to create new features. This process was repeated for the team pitching and team batting stat tables. Each of the tables were also join to the game table and rolling sums and average were taken for certain columns that will be further transformed. Team data was also partition by team over 25 games. After creating three tables containing transformed rolling stats for team batting, team pitching, and starting pitcher, the tables were joined to  
+
+```sql
+CREATE TEMPORARY TABLE rolling_starting_pitch ENGINE=MEMORY AS
+Select rlsp.game_id,
+       rlsp.local_date,
+       rlsp.pitcher,
+       CASE
+           WHEN rlsp.r_innings = 0 then 0.0000
+           else (rlsp.r_walk + rlsp.r_hit) / rlsp.r_innings
+        END as 'SP_WHIP',
+       rlsp.r_strikeout/rlsp.r_walk as 'SP_KBB',    
+}
+```
