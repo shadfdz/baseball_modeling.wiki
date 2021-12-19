@@ -1,6 +1,6 @@
 ### Feature Engineering
 
-All Features were created as a difference between opposing teams. The rolling data is calculated over a **25 preceding game** window unless stated.
+All Features were created as a difference between opposing teams. The rolling data is calculated over a **25 preceding game** window unless stated. 
 
 #### Starting Pitcher Features
 * [WHIP](https://en.wikipedia.org/wiki/Walks_plus_hits_per_inning_pitched) - a [sabermetric](https://en.wikipedia.org/wiki/Sabermetrics) which is the walks + hits / innings pitched. This metric would indicate how often a pitcher gets a batter on to a plate. The lower the number, the better.
@@ -39,5 +39,16 @@ All Features were created as a difference between opposing teams. The rolling da
 * hr_so - homeruns / strikouts
 
 #### Team Batting Features
+* a_hr - average home runs for last 10 games 
 
+* hrHits - homeruns / hits
 
+* BA - batting average. hits / atBat
+
+* strike_AB - strikeouts / atBat
+
+* Sachits - sacrificial Hits / Hits
+
+* score_pa - score / plate appearances
+
+* win_50 - total wins over last 50 games
