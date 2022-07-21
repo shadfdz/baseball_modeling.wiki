@@ -4,20 +4,24 @@ The correlated features were dropped and a new processed dataframe with the rema
 
 #### Logistic Regression
 Accuracy: 0.52
+
 ROC AUC Score: 0.540
 
 #### Random Forest
 Accuracy: 0.521
+
 ROC AUC Score: 0.534
 
 #### Linear Discriminant Analysis
 LDA
 Accuracy: 0.528
+
 ROC AUC Score: 0.539
 
 #### Support Vector Machines
 SVM
 Accuracy: 0.535
+
 ROC AUC Score: 0.537
 
 The scores for each model indicates an insignificant predictive power for each model with an average of 0.52 for all four models. The SVM model showed a higher accuracy while logistic regression had a better AUC. 
