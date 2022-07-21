@@ -21,3 +21,14 @@ Accuracy: 0.535
 ROC AUC Score: 0.537
 
 The scores for each model indicates an insignificant predictive power for each model with an average of 0.52 for all four models. The SVM model showed a higher accuracy while logistic regression had a better AUC. 
+
+<img src="https://github.com/shadfdz/baseball_modeling/blob/master/images/cm_lr.png" alt="drawing" width="700"/>
+
+<img src="https://github.com/shadfdz/baseball_modeling/blob/master/images/cm_rf.png" alt="drawing" width="700"/>
+
+<img src="https://github.com/shadfdz/baseball_modeling/blob/master/images/cm_lda.png" alt="drawing" width="700"/>
+
+<img src="https://github.com/shadfdz/baseball_modeling/blob/master/images/cm_svm.png" alt="drawing" width="700"/>
+
+
+<img src="https://github.com/shadfdz/baseball_modeling/blob/master/images/roc_curve.png" alt="drawing" width="700"/>
