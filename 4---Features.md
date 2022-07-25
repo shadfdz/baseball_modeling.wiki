@@ -2,7 +2,6 @@
 
 All Features were created as a difference between the opposing teams. The rolling data is calculated over a **25 preceding game** window unless stated. 
 
-##### The difference between the stats of the starting pitcher and the 
 * [WHIP](https://en.wikipedia.org/wiki/Walks_plus_hits_per_inning_pitched) - a [sabermetric](https://en.wikipedia.org/wiki/Sabermetrics) which is the walks + hits / innings pitched. This metric would indicate how often a pitcher gets a batter on to a plate. The lower the number, the better.
 
 * [K/BB](https://en.wikipedia.org/wiki/Strikeout-to-walk_ratio) - strike to walkout ratio. An established stat which shows how often a pitcher gets to strikeout a batter vs how often the pitcher lets a batter walk to a plate. 
