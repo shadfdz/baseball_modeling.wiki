@@ -1,6 +1,6 @@
 ### Modeling
 
-The correlated features were dropped and a new processed dataframe with the remaining features. Sci-kit learn's min max scaler was used to scale the values of each feature. No imputation was required since the dataframe did not contain any NaNs. The response variable was encoded also and the Year column was added for the train test validation split. The training data was assigned to games played from 2007-2010. The data for 2011 was assigned as the holdout set. The year column was then dropped. Each model was trained although hyper parameter tuning was done performed for random forest, lda, and svm. An ROC area under the curve was calculated for each model. The following were the test results as well as the score.
+The correlated features were dropped and a new processed dataframe with the remaining features. Sci-kit learn's min max scaler was used to scale the values of each feature. No imputation was required since the dataframe did not contain any NaNs. The response variable was encoded also and the Year column was added for the train test validation split. The training data was assigned to games played from 2007-2010. The data for 2011 was assigned as the holdout set. The year column was then dropped. Each model was trained although hyper parameter tuning was done performed for random forest, lda, and svm.
 
 ### Performance Metrics
 
@@ -26,7 +26,11 @@ If we want to care about either winning or losing (maybe bet on loss also?), we 
 
 Accuracy = TP + TN / TP + TN + FP + FN
 
+
+
 ### Results
+
+Recent related work on sports betting have accuracies between 55-60%
 
 | Model | Precision | Accuracy |
 | --- | ----------- | ---- |
