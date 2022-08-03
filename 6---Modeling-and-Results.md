@@ -7,34 +7,34 @@ The correlated features were dropped and a new processed dataframe with the rema
 #### Statistics
 
 True Positive (TP): Predicted win that is an actual wins
+
 True Negative (TN): Predicted loss that is an actual losses
+
 False Positive (FP): Predicted win that is actually a loss
+
 False Negative (FN): Predicted loss that is actually a win
-Sensitivity or True Positive Rate (TPR): TP / (TP + FN)
-Specificity or True Negative Rate (TNR): TN / (TN / FP)
-False Positive Rate (FPR): 1 - Specificity
 
 #### Precision
 
-Since we have a limited betting budget, we want to use precision to minimize our false positive rate.
+Depending on the betting situation, if we have a limited betting budget, we would less false positives
 
 Precision = TP / (TP + FP)
 
-#### AUC 
+#### Accuracy
 
-There is a trade of between the TPR and the FPR. An excellent would have a high TPR and a low FPR. The receiver operating characteristic curve (ROC) shows the relationship between the two metrics at varying probability threshold of the win class. The area under the ROC curve indicates how well the model is discriminating between the win and loss classes
+If we want to care about either winning or losing (maybe bet on loss also?), we can use accuracy given by:
+
+Accuracy = TP + TN / TP + TN + FP + FN
 
 ### Results
 
-| Model | Precision | AUC |
+| Model | Precision | Accuracy |
 | --- | ----------- | ---- |
-| Logistic Regression | 0.524 | 0.534 |
-| Random Forest | 0.524 | 0.534 |
-| LDA | 0.527 | 0.539 |
-| SVM | 0.529 | 0.537 |
+| Logistic Regression | 0.524 | 0.524 |
+| Random Forest | 0.524 | 0.521 |
+| LDA | 0.527 | 0.528 |
+| SVM | 0.529 | 0.535 |
 
-
-The scores for each model indicates an insignificant predictive power for each model with an average of 0.52 for all four models. The SVM model showed a higher accuracy while logistic regression had a better AUC. 
 
 <img src="https://github.com/shadfdz/baseball_modeling/blob/master/images/cm_lr.png" alt="drawing" width="650"/>
 
