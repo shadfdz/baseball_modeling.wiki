@@ -9,7 +9,7 @@ The explore predictive features, a class called plotter was called which plots e
 
 Results indicate that the starting pitcher's average strikeout over 50 games was the highest ranked predictor with a t-value at six and a p value at 0.0e-4. The scatter plot shows an obvious slope. The violin plot of the predictor show a slight class separation between the two response outcomes. The binned difference mean of response shows a higher valued difference in the left side of the plot. The same can be said for the plots of KBB and FIP which ranked under the strikeout over 50 games. 
 
-![violing](https://github.com/shadfdz/bda696_project/blob/880ddfc59cc99727c180b499cc7f435e2b7e81aa/images/win_lose.png)
+![violing](https://github.com/shadfdz/baseball_modeling/blob/5072f806e5ac93b8164575ef115324a6c9d0381f/images/win_lose.png)
 
 ![scatter](https://github.com/shadfdz/bda696_project/blob/880ddfc59cc99727c180b499cc7f435e2b7e81aa/images/gokpredictve.png)
 
