@@ -9,11 +9,11 @@ The explore predictive features, a class called plotter was called which plots e
 
 Results indicate that the starting pitcher's average strikeout over 50 games was the highest ranked predictor with a t-value at six and a p value at 0.0e-4. The scatter plot shows an obvious slope. The violin plot of the predictor show a slight class separation between the two response outcomes. The binned difference mean of response shows a higher valued difference in the left side of the plot. The same can be said for the plots of KBB and FIP which ranked under the strikeout over 50 games. 
 
-![violing](https://github.com/shadfdz/bda696_project/blob/880ddfc59cc99727c180b499cc7f435e2b7e81aa/images/winlose.png)
+![violing](https://github.com/shadfdz/bda696_project/blob/880ddfc59cc99727c180b499cc7f435e2b7e81aa/images/win_lose.png)
 
 ![scatter](https://github.com/shadfdz/bda696_project/blob/880ddfc59cc99727c180b499cc7f435e2b7e81aa/images/gokpredictve.png)
 
-![bmr_sp_s0](https://github.com/shadfdz/baseball_modeling/blob/master/images/bmr_sp50.png)
+![bmr_sp_s0](https://github.com/shadfdz/baseball_modeling/blob/master/images/brm_sp50.png)
 
 The team batting strike over atbat was ranked fourth although it has a t value of 0.8 and a p value at 0.4. Its linear regression plot shows an almost flat line although its plot shows some slight separation but the win class has a much large top/bottom span. The team pitching homerun over strikeouts, hits over walks, and single, double, triple over force outs are equally close although sdt_fo has a zero t value indicating that it may not be a good predictor. 
 
